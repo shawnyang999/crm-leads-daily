@@ -21,12 +21,12 @@ install.sh / install.ps1     一键安装/更新脚本
 
 ### 1. 装到 skills 目录
 
-本仓库为私有仓库，新电脑先完成 GitHub 鉴权（`gh auth login`，或用带 PAT 的 clone 地址）。
+仓库为公开仓库，新电脑直接克隆即可，不需要 GitHub 鉴权。
 
 Windows PowerShell：
 
 ```powershell
-git clone <本仓库地址> "$env:USERPROFILE\.workbuddy\skills\crm-leads-daily"
+git clone https://github.com/shawnyang999/crm-leads-daily.git "$env:USERPROFILE\.workbuddy\skills\crm-leads-daily"
 # 或已有则更新
 & "$env:USERPROFILE\.workbuddy\skills\crm-leads-daily\install.ps1"
 ```
@@ -34,7 +34,7 @@ git clone <本仓库地址> "$env:USERPROFILE\.workbuddy\skills\crm-leads-daily"
 macOS / Linux / Git Bash：
 
 ```bash
-git clone <本仓库地址> ~/.workbuddy/skills/crm-leads-daily
+git clone https://github.com/shawnyang999/crm-leads-daily.git ~/.workbuddy/skills/crm-leads-daily
 # 或已有则更新
 bash ~/.workbuddy/skills/crm-leads-daily/install.sh
 ```
